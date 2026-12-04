@@ -619,6 +619,36 @@
    "Consider tranexamic acid with treatment when levels are below 0.5 iu/ml, or alone above 0.5 iu/ml if indicated (continue after miscarriage until bleeding settles); desmopressin can raise factor VIII antenatally (restrict fluids to 1 litre for 24 hours or monitor electrolytes); use recombinant factor VIII if desmopressin response is insufficient and recombinant factor IX to cover procedures when factor IX is below 0.5 iu/ml; monitor factor levels before and after infusion.",
    "Have a clear intrapartum plan for carrier and baby before 37 weeks, with anaesthetic clinic review and neonatology informed; manage an undiagnosed male fetus as if affected; avoid external cephalic version in affected or potentially affected male fetuses and in obligate or possible carriers of severe haemophilia B.",
    "Decide timing and mode of delivery jointly with the multidisciplinary team; discuss planned lower-segment caesarean for affected male babies, especially severe haemophilia or unknown status, weighing obstetric factors, maternal bleeding risk, preference and reproductive expectations; plan elective caesarean at 39+0 weeks with a clear plan if labour starts earlier."
+  ],
+  "https://www.nice.org.uk/guidance/ng126/": [
+   "Refer women who are haemodynamically unstable or in significant pain or bleeding directly to A&E. Ectopic pregnancy often presents atypically, and about a third of cases have no known risk factors. Offer a pregnancy test to women of reproductive age with non-specific symptoms.",
+   "Early pregnancy assessment service: available 7 days a week, with attendance within 24 hours if the clinical situation warrants it. Offer a transvaginal scan first; use a transabdominal scan if transvaginal is unacceptable.",
+   "Diagnosing miscarriage: if CRL is under 7.0 mm or mean sac diameter is under 25.0 mm (transvaginal) with no heartbeat or no fetal pole, rescan at least 7 days later. At or above those sizes, get a second opinion and/or rescan at least 7 days later. Transabdominal findings need a rescan at least 14 days later.",
+   "Pregnancy of unknown location: treat as possible ectopic until located. Do not use hCG to locate the pregnancy. Take 2 hCG measurements about 48 hours apart. A rise over 63% suggests a developing intrauterine pregnancy (scan in 7 to 14 days). A fall over 50% suggests the pregnancy is unlikely to continue.",
+   "Threatened miscarriage: with bleeding and a previous miscarriage, offer vaginal micronised progesterone 400 mg twice daily if the intrauterine pregnancy is confirmed by scan. Continue to 16 completed weeks if a heartbeat is confirmed.",
+   "Miscarriage management: expectant for 7 to 14 days first line. Missed miscarriage medical: mifepristone 200 mg orally, then misoprostol 800 micrograms 48 hours later. Incomplete miscarriage: misoprostol 600 micrograms (800 micrograms as an alternative); no mifepristone. Home urine pregnancy test at 3 weeks.",
+   "Tubal ectopic: expectant management is an option if stable, pain free, mass under 35 mm, no heartbeat and hCG 1,000 IU/L or less (consider if under 1,500). Methotrexate if hCG under 1,500 IU/L with no significant pain. Surgery first line if significant pain, mass 35 mm or more, heartbeat visible or hCG 5,000 IU/L or more. Choice of methotrexate or surgery for hCG 1,500 to under 5,000 IU/L.",
+   "Surgery should be laparoscopic where possible; offer salpingectomy unless there are risk factors for infertility (then consider salpingotomy). Follow up hCG after methotrexate on days 4 and 7, then weekly until negative.",
+   "Anti-D (2026 update): not offered up to and including 11+6 weeks. For RhD-negative women at 12+0 to 12+6 weeks having medical or surgical management, offer at least 250 IU (50 micrograms). Consider it for threatened miscarriage with heavy or recurrent bleeding at 12+0 to 12+6. No Kleihauer test."
+  ],
+  "https://www.nice.org.uk/guidance/cg30/": [
+   "Offer women information about and a choice of all methods, including LARC, and provide the method most acceptable to them if not contraindicated.",
+   "Give detailed verbal and written information on efficacy, duration of use, risks and side effects, non-contraceptive benefits, initiation and removal, and when to seek help.",
+   "Take a medical history (family, menstrual, contraceptive, sexual) and exclude pregnancy before starting any method. Supply an interim method at the first appointment if needed.",
+   "Obtain and document informed consent when a LARC method is used outside its UK Marketing Authorisation.",
+   "Women with a current VTE who need hormonal contraception during treatment should be referred to a specialist in contraceptive care.",
+   "Promote safer sex, be able to assess STI risk and advise testing. Consider child protection and the Fraser guidelines for women under 16.",
+   "Support women with learning or physical disabilities to make their own decisions about contraception.",
+   "IUDs and the IUS should only be fitted by trained personnel with continuing experience of at least one fitting a month. Implants should be inserted and removed only by trained professionals."
+  ],
+  "https://www.nice.org.uk/guidance/ng195/": [
+   "Risk factors for early-onset neonatal infection: GBS in a previous baby or maternal GBS colonisation, bacteriuria or infection; preterm spontaneous labour before 37 weeks; ruptured membranes over 18 hours before preterm birth or over 24 hours before term birth; maternal sepsis; chorioamnionitis. Red flag: suspected or confirmed infection in another multiple-pregnancy baby.",
+   "Red flag clinical indicators in the baby: apnoea, seizures, need for CPR, need for mechanical ventilation, signs of shock. Other indicators include altered behaviour or tone, feeding difficulty, respiratory distress, abnormal heart rate, hypoxia, jaundice within 24 hours and temperature abnormality.",
+   "Intrapartum antibiotics: offer in preterm labour, GBS colonisation, bacteriuria or infection (unless a negative enrichment culture or PCR swab at 35 to 37 weeks), a previous baby with invasive GBS, or clinical chorioamnionitis. Give benzylpenicillin without chorioamnionitis; benzylpenicillin plus gentamicin plus metronidazole with chorioamnionitis. Give the first dose as soon as possible after labour starts.",
+   "Early-onset infection, first-choice empirical regimen: IV benzylpenicillin 25 mg/kg every 12 hours (consider every 8 hours if very ill) plus gentamicin starting dose 5 mg/kg, usually every 36 hours, unless local resistance data indicate otherwise. Add a Gram-negative agent (for example cefotaxime) if Gram-negative sepsis is shown.",
+   "Early-onset duration: 7 days IV for a positive blood culture or strongly suspected sepsis. Stop at 36 hours if blood culture is negative, initial suspicion was not strong, the baby is reassuring and CRP levels and trends are reassuring.",
+   "Late-onset infection in a neonatal unit: narrow-spectrum combination first line (such as IV flucloxacillin plus gentamicin), guided by local resistance data. Add metronidazole if necrotising enterocolitis is suspected. Consider stopping at 48 hours if culture is negative and suspicion and CRP are reassuring; 7 days for a positive blood culture.",
+   "Gentamicin monitoring: measure the trough before the second dose and before every subsequent third dose. Aim for a trough under 2 mg/litre (under 1 mg/litre if more than 3 doses). Do not withhold a dose because a trough result is delayed unless renal function is impaired."
   ]
  }
-}
+   }
